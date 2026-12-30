@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>HorseRacing</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Horse Racing API</Authors>
+    <Description>Official C# client for the Horse Racing API: results, racecards, form, pedigrees, draw bias, standard times and statistics for horses, trainers, jockeys and courses in 37 countries.</Description>
+    <PackageTags>horse-racing horse-racing-api racecards race-results form draw-bias uk-racing irish-racing sports-data sdk</PackageTags>
+    <PackageProjectUrl>https://apihorseracing.com</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/APIHorseRacing/csharp-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="HorseRacing.Tests" />
+  </ItemGroup>
+
+</Project>
